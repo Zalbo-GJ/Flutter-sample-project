@@ -1,7 +1,7 @@
-<a href="https://flutter-sample-project.vercel.app"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
   <img src="docs/hero-light.svg" alt="BellBoy: Flutter login flow: Splash screen and e-mail login for a delivery app, structured by feature with GetX." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://flutter-sample-project.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-02a9f4?style=for-the-badge" alt="Open live demo"></a>
@@ -18,6 +18,15 @@
   <tr>
     <td width="50%" valign="top">✉️&nbsp; Links to find your e-mail or reset your password</td>
     <td width="50%" valign="top">🔐&nbsp; Google Sign-In package wired in</td>
+  </tr>
+</table>
+
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-splash.jpg"><img src="docs/screens/01-splash.jpg" alt="Splash: Branded launch screen" width="260"></a><br><b>Splash</b><br><sub>Branded launch screen</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-log-in.jpg"><img src="docs/screens/02-log-in.jpg" alt="Log in: E-mail first login flow" width="260"></a><br><b>Log in</b><br><sub>E-mail first login flow</sub></td>
   </tr>
 </table>
 
