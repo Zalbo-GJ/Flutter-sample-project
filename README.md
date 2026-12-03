@@ -1,31 +1,30 @@
-<div align="center">
+<a href="https://flutter-sample-project.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="BellBoy: Flutter login flow: Splash screen and e-mail login for a delivery app, structured by feature with GetX." width="100%">
+</picture></a>
 
-# BellBoy: Flutter login flow
+<p align="center">
+  <a href="https://flutter-sample-project.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-02a9f4?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square" alt="GetX">
+</p>
 
-**Splash screen and e-mail login for a delivery app, structured by feature with GetX.**
+<table>
+  <tr>
+    <td width="50%" valign="top">🔐&nbsp; Branded splash screen that moves on to login</td>
+    <td width="50%" valign="top">✉️&nbsp; E-mail login with live validation of the input</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">✉️&nbsp; Links to find your e-mail or reset your password</td>
+    <td width="50%" valign="top">🔐&nbsp; Google Sign-In package wired in</td>
+  </tr>
+</table>
 
-<a href="https://flutter-sample-project.vercel.app"><img src="https://img.shields.io/badge/Live_demo-flutter--sample--project.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<a id="-quick-start"></a>
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/GetX-8A2BE2?style=flat-square" alt="GetX">
-
-</div>
-
-<br>
-
-<p align="center"><a href="https://flutter-sample-project.vercel.app"><img src="docs/screenshot.jpg" alt="BellBoy login screen" width="320"></a></p>
-
-## About
-
-A sample Flutter project for an app called BellBoy. It shows a branded splash screen and then a login screen where the button stays disabled until a valid e-mail is entered. State and navigation are handled with GetX, and the code is split into feature folders.
-
-## Features
-
-- Branded splash screen that moves on to login
-- E-mail login with live validation of the input
-- Links to find your e-mail or reset your password
-- Google Sign-In package wired in
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 ```bash
 git clone https://github.com/Zalbo-GJ/Flutter-sample-project.git
@@ -34,7 +33,10 @@ flutter pub get
 flutter run
 ```
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -42,7 +44,10 @@ flutter run
 | State and routing | GetX |
 | Auth | google_sign_in |
 
-## Project structure
+</details>
+
+<details>
+<summary><b>📁 Project structure</b></summary>
 
 ```text
 lib/
@@ -55,6 +60,6 @@ lib/
   main.dart
 ```
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
